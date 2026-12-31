@@ -61,6 +61,24 @@ Keybinds won't appear unless you add the [description flag](https://wiki.hyprlan
 
 ---
 
+#### Hold Super to filter shortcuts
+
+On Hyprland 0.55 with Lua configuration, copy [hyprwhichkey-held.lua](./examples/hyprwhichkey-held.lua)
+next to `hyprland.lua` and add this line to `hyprland.lua`:
+
+```lua
+require("hyprwhichkey-held")
+```
+
+Hold either Super key by itself until the overlay appears. The delay follows
+Hyprland's `input.repeat_delay`. While holding Super, press Shift, Ctrl, or Alt
+to see only shortcuts with exactly those modifiers. For example, holding Alt
+shows Super+Alt shortcuts. Release Alt to see the full list again.
+
+Releasing Super closes only the overlay opened by the hold. Manual toggles and
+submap hints work independently. The example uses non-consuming bindings so
+you can still use the shortcuts while looking at the list.
+
 ### Showcase
 
 ![hyprwhichkey-base](./assets/hyprwhichkey-base.png)
